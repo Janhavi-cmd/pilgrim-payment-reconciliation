@@ -1,0 +1,108 @@
+type,order_id,payment_id,gateway,amount_rs,evidence
+DUPLICATE_CAPTURE,PG100140,pay_Uxf4X8ERz2S3Cf,razorpay,639.2,"2 successful payments (razorpay:pay_J7ku9d5ztAhwiF, razorpay:pay_Uxf4X8ERz2S3Cf) for one order of Rs 639.20; refund the extra"
+DUPLICATE_CAPTURE,PG100986,6205587187,cashfree,719.2,"2 successful payments (cashfree:3652796264, cashfree:6205587187) for one order of Rs 719.20; refund the extra"
+DUPLICATE_CAPTURE,PG101358,pay_WBUsYbjdrcqCCF,razorpay,460.75,"2 successful payments (razorpay:pay_RSiLkAB4vpL6BY, razorpay:pay_WBUsYbjdrcqCCF) for one order of Rs 460.75; refund the extra"
+DUPLICATE_CAPTURE,PG101955,3800960584,cashfree,1198.5,"2 successful payments (cashfree:2633335751, cashfree:3800960584) for one order of Rs 1198.50; refund the extra"
+DUPLICATE_CAPTURE,PG102291,8607803914,cashfree,2427.3,"2 successful payments (cashfree:5057220218, cashfree:8607803914) for one order of Rs 2427.30; refund the extra"
+DUPLICATE_CAPTURE,PG103813,pay_GGr4yY3pfPseKX,razorpay,1917.6,"2 successful payments (razorpay:pay_W3TcxYEJDbrBus, razorpay:pay_GGr4yY3pfPseKX) for one order of Rs 1917.60; refund the extra"
+DUPLICATE_CAPTURE,PG103869,pay_SsdZwZUdzEJ6u5,razorpay,423.25,"2 successful payments (razorpay:pay_PEkVEsthRuMscZ, razorpay:pay_SsdZwZUdzEJ6u5) for one order of Rs 423.25; refund the extra"
+DUPLICATE_CAPTURE,PG104092,pay_6y7nz8N5RQR7Xd,razorpay,719.1,"2 successful payments (razorpay:pay_wTw5Kfdjc8Ft5M, razorpay:pay_6y7nz8N5RQR7Xd) for one order of Rs 719.10; refund the extra"
+UNKNOWN_ORDER,PG986829,pay_Lr9HXVJYqVwKiR,razorpay,649.0,"razorpay captured Rs 649.00 for order PG986829, which is not in the store"
+UNKNOWN_ORDER,PG953665,pay_5bvnNByBysqCRi,razorpay,1098.0,"razorpay captured Rs 1098.00 for order PG953665, which is not in the store"
+UNKNOWN_ORDER,PG941819,pay_RMwLqHeGLRyMDq,razorpay,649.0,"razorpay captured Rs 649.00 for order PG941819, which is not in the store"
+UNKNOWN_ORDER,PG950081,pay_KsHhkpVJ2cyANK,razorpay,499.0,"razorpay captured Rs 499.00 for order PG950081, which is not in the store"
+UNKNOWN_ORDER,PG914441,pay_CXph9AFMvSvTKw,razorpay,499.0,"razorpay captured Rs 499.00 for order PG914441, which is not in the store"
+UNKNOWN_ORDER,PG940139,pay_NTQaxis3kcnGTm,razorpay,899.0,"razorpay captured Rs 899.00 for order PG940139, which is not in the store"
+UNKNOWN_ORDER,PG120841,pay_wSgFVMhJy5AYFz,razorpay,499.0,"razorpay captured Rs 499.00 for order PG120841, which is not in the store"
+UNKNOWN_ORDER,PG120151,pay_85ctFqb6MR3Jsb,razorpay,799.0,"razorpay captured Rs 799.00 for order PG120151, which is not in the store"
+UNKNOWN_ORDER,PG120289,pay_i7twMDq8g3tbiE,razorpay,999.0,"razorpay captured Rs 999.00 for order PG120289, which is not in the store"
+UNKNOWN_ORDER,PG120525,pay_jxr7A2EtMKbrnY,razorpay,999.0,"razorpay captured Rs 999.00 for order PG120525, which is not in the store"
+UNKNOWN_ORDER,PG120328,pay_Xc5eaFQTMmJQNT,razorpay,999.0,"razorpay captured Rs 999.00 for order PG120328, which is not in the store"
+UNKNOWN_ORDER,PG120429,pay_ZF7NfgKgbuqAYZ,razorpay,499.0,"razorpay captured Rs 499.00 for order PG120429, which is not in the store"
+UNKNOWN_ORDER,PG120012,pay_UujPGAP8TVcqTP,razorpay,999.0,"razorpay captured Rs 999.00 for order PG120012, which is not in the store"
+UNKNOWN_ORDER,PG120366,pay_4GUn9H2dHtyFFK,razorpay,799.0,"razorpay captured Rs 799.00 for order PG120366, which is not in the store"
+UNKNOWN_ORDER,PG120053,pay_Lq2VVKBZMB6NCd,razorpay,799.0,"razorpay captured Rs 799.00 for order PG120053, which is not in the store"
+AMOUNT_MISMATCH,PG104207,pay_9cLuWvzasfAPLe,razorpay,-150.0,razorpay captured Rs 178.20 but order total is Rs 328.20
+AMOUNT_MISMATCH,PG102267,pay_stp83vjUb24swy,razorpay,-200.0,razorpay captured Rs 798.00 but order total is Rs 998.00
+AMOUNT_MISMATCH,PG100899,pay_XgMy97iRqejNAv,razorpay,-50.0,razorpay captured Rs 1094.95 but order total is Rs 1144.95
+AMOUNT_MISMATCH,PG100578,pay_wQ75QqRqp3UPEB,razorpay,-200.0,razorpay captured Rs 518.20 but order total is Rs 718.20
+AMOUNT_MISMATCH,PG104690,4956225650,cashfree,-50.0,cashfree captured Rs 698.50 but order total is Rs 748.50
+OUTSIDE_EXPORT_WINDOW,PG101533,,razorpay,799.2,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG104363,,razorpay,799.2,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG104673,,razorpay,1098.0,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG103488,,razorpay,799.0,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG101121,,razorpay,1438.2,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG103692,,razorpay,999.0,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG104298,,razorpay,2877.6,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG103307,,razorpay,898.5,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG104781,,razorpay,2548.3,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG100421,,razorpay,398.0,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG103575,,razorpay,2038.3,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG104346,,razorpay,498.0,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG103941,,razorpay,673.5,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG103658,,razorpay,448.0,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG100515,,razorpay,549.0,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG102879,,razorpay,1497.0,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG102503,,razorpay,1497.0,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG102927,,razorpay,408.1,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG104491,,razorpay,1278.4,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG104758,,razorpay,345.65,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG100428,,razorpay,699.0,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+OUTSIDE_EXPORT_WINDOW,PG104295,,razorpay,1199.0,"Razorpay export covers November in UTC, so payments in the first 5.5 hours of 1 Nov IST are in the October file; check there"
+PAID_NO_PAYMENT,PG104737,,razorpay,363.1,Store marks order 'paid' via razorpay but no successful payment exists
+PAID_NO_PAYMENT,PG102554,,razorpay,460.75,Store marks order 'paid' via razorpay but no successful payment exists
+PAID_NO_PAYMENT,PG101724,,cashfree,809.1,Store marks order 'paid' via cashfree but no successful payment exists
+PAID_NO_PAYMENT,PG102851,,razorpay,1278.4,Store marks order 'paid' via razorpay but no successful payment exists
+PAID_NO_PAYMENT,PG100439,,razorpay,1198.5,Store marks order 'paid' via razorpay but no successful payment exists
+NOT_SETTLED,PG104059,pay_2N2bhMrvtEzbr5,razorpay,799.0,Captured on 02 Nov but not in any razorpay settlement up to 09 Dec
+NOT_SETTLED,PG101424,pay_kSghNrLCKVs4S6,razorpay,1199.0,Captured on 09 Nov but not in any razorpay settlement up to 09 Dec
+NOT_SETTLED,PG100579,pay_hwnQYMeXcZJwxB,razorpay,958.4,Captured on 25 Nov but not in any razorpay settlement up to 09 Dec
+NOT_SETTLED,PG103482,pay_ieYje6XD4pm9Cu,razorpay,898.0,Captured on 27 Nov but not in any razorpay settlement up to 09 Dec
+NOT_SETTLED,PG100231,3889041823,cashfree,1017.45,Captured on 09 Nov but not in any cashfree settlement up to 09 Dec
+NOT_SETTLED,PG101879,9131261832,cashfree,549.0,Captured on 21 Nov but not in any cashfree settlement up to 09 Dec
+NOT_SETTLED,PG104827,7100124334,cashfree,1098.0,Captured on 27 Nov but not in any cashfree settlement up to 09 Dec
+SETTLEMENT_NO_PAYMENT,,pay_THsftpRqq7argq,razorpay,999.0,"Settlement setl_aWJLfFqJzcsm pays out pay_THsftpRqq7argq, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_FmFaugFheuGHAQ,razorpay,2877.6,"Settlement setl_aWJLfFqJzcsm pays out pay_FmFaugFheuGHAQ, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_PJLGd2mx4iCfAG,razorpay,1438.2,"Settlement setl_aWJLfFqJzcsm pays out pay_PJLGd2mx4iCfAG, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_fqsbKTkCn5rYLL,razorpay,2548.3,"Settlement setl_aWJLfFqJzcsm pays out pay_fqsbKTkCn5rYLL, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_AseER7zsdB8UJE,razorpay,1199.0,"Settlement setl_aWJLfFqJzcsm pays out pay_AseER7zsdB8UJE, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_hCz5DndScHTanr,razorpay,2038.3,"Settlement setl_aWJLfFqJzcsm pays out pay_hCz5DndScHTanr, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_CE4Cvmq4jwEAgL,razorpay,799.0,"Settlement setl_aWJLfFqJzcsm pays out pay_CE4Cvmq4jwEAgL, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_ikPV2TSKXRhUJT,razorpay,1497.0,"Settlement setl_aWJLfFqJzcsm pays out pay_ikPV2TSKXRhUJT, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_B7qtMcKir5gZvh,razorpay,799.2,"Settlement setl_aWJLfFqJzcsm pays out pay_B7qtMcKir5gZvh, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_yTNS4ta597TWiK,razorpay,398.0,"Settlement setl_aWJLfFqJzcsm pays out pay_yTNS4ta597TWiK, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_eZfuGwanWUBJNG,razorpay,898.5,"Settlement setl_aWJLfFqJzcsm pays out pay_eZfuGwanWUBJNG, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_E4vyHZz8UWzEcV,razorpay,1278.4,"Settlement setl_aWJLfFqJzcsm pays out pay_E4vyHZz8UWzEcV, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_MfCpPFqFyMxEKX,razorpay,799.2,"Settlement setl_aWJLfFqJzcsm pays out pay_MfCpPFqFyMxEKX, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_ynpnFe9m7BtxMg,razorpay,345.65,"Settlement setl_aWJLfFqJzcsm pays out pay_ynpnFe9m7BtxMg, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_x98ugL8LiyuB6y,razorpay,699.0,"Settlement setl_aWJLfFqJzcsm pays out pay_x98ugL8LiyuB6y, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_bqAscsHArdCQQj,razorpay,408.1,"Settlement setl_aWJLfFqJzcsm pays out pay_bqAscsHArdCQQj, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_xziyURxMT6V4Zh,razorpay,549.0,"Settlement setl_aWJLfFqJzcsm pays out pay_xziyURxMT6V4Zh, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_4SiKKT2P4BMXrW,razorpay,1497.0,"Settlement setl_aWJLfFqJzcsm pays out pay_4SiKKT2P4BMXrW, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_ffBartDw5XQNfD,razorpay,498.0,"Settlement setl_aWJLfFqJzcsm pays out pay_ffBartDw5XQNfD, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_CHvFaBBJdjVvpd,razorpay,448.0,"Settlement setl_aWJLfFqJzcsm pays out pay_CHvFaBBJdjVvpd, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_YCtDkCACEjtKcA,razorpay,1098.0,"Settlement setl_aWJLfFqJzcsm pays out pay_YCtDkCACEjtKcA, which is not in the payment export"
+SETTLEMENT_NO_PAYMENT,,pay_UVSYB84QMxNHKS,razorpay,673.5,"Settlement setl_aWJLfFqJzcsm pays out pay_UVSYB84QMxNHKS, which is not in the payment export"
+BATCH_NOT_IN_BANK,,,razorpay,79720.43,razorpay settlement UTR231010945975 has no matching bank credit
+BANK_AMOUNT_DIFF,,,cashfree,-250.0,cashfree batch UTR919520984634 should pay Rs 23633.04 but bank received Rs 23383.04
+COD_SHORT_REMITTED,PG102367,,,-100.0,Bluedart collected Rs 549.00 but remitted Rs 449.00 (ref BLU-REM-70433)
+COD_SHORT_REMITTED,PG103199,,,-100.0,Bluedart collected Rs 799.00 but remitted Rs 699.00 (ref BLU-REM-70433)
+COD_SHORT_REMITTED,PG103552,,,-100.0,Delhivery collected Rs 798.00 but remitted Rs 698.00 (ref DEL-REM-91718)
+COD_SHORT_REMITTED,PG101333,,,-150.0,Bluedart collected Rs 1348.50 but remitted Rs 1198.50 (ref BLU-REM-41502)
+COD_SHORT_REMITTED,PG104372,,,-100.0,Delhivery collected Rs 899.00 but remitted Rs 799.00 (ref DEL-REM-40037)
+COD_NOT_REMITTED,PG104273,,,678.3,"Delivered 03 Nov, remittance was due by 13 Nov and none received"
+COD_NOT_REMITTED,PG100100,,,498.0,"Delivered 10 Nov, remittance was due by 20 Nov and none received"
+COD_NOT_REMITTED,PG101225,,,2548.3,"Delivered 12 Nov, remittance was due by 22 Nov and none received"
+COD_NOT_REMITTED,PG100388,,,1499.0,"Delivered 11 Nov, remittance was due by 21 Nov and none received"
+COD_NOT_REMITTED,PG104322,,,528.2,"Delivered 14 Nov, remittance was due by 24 Nov and none received"
+COD_NOT_REMITTED,PG103598,,,1598.0,"Delivered 13 Nov, remittance was due by 23 Nov and none received"
+COD_NOT_REMITTED,PG102702,,,958.4,"Delivered 20 Nov, remittance was due by 30 Nov and none received"
+COD_NOT_REMITTED,PG104374,,,878.4,"Delivered 17 Nov, remittance was due by 27 Nov and none received"
+COD_NOT_REMITTED,PG104138,,,559.2,"Delivered 21 Nov, remittance was due by 01 Dec and none received"
+COD_NOT_REMITTED,PG102113,,,385.75,"Delivered 22 Nov, remittance was due by 02 Dec and none received"
+REFUND_FAILED,PG104189,9639052986,cashfree,1198.5,Refund rfnd_sfGP2HF2pVsJ failed at cashfree; store still shows it as refunded
+REFUND_FAILED,PG102478,pay_Fs9jQMFXLnCD7h,razorpay,549.0,Refund rfnd_fECDNc6adAdP failed at razorpay; store still shows it as refunded
+REFUND_FAILED,PG104172,pay_axwTPCmaB5UKm8,razorpay,498.0,Refund rfnd_mwzgrjmE2YpT failed at razorpay; store still shows it as refunded
+REFUND_FAILED,PG101554,pay_hJPJ8Va7zSTgHC,razorpay,448.2,Refund rfnd_uXdzDbns9XWt failed at razorpay; store still shows it as refunded
+DISPUTE_DATE_AFTER_DATA,,pay_9QntuvFsL7ni6t,razorpay,1347.75,"Dispute disp_aLQAB7RABV dated 19 Dec, after the data cut-off; verify"
+DISPUTE_DATE_AFTER_DATA,,7527394528,cashfree,1198.0,"Dispute disp_9Cj2LNWA97 dated 22 Dec, after the data cut-off; verify"
