@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .venv/
 data_uploads/
+local.db
+*.db

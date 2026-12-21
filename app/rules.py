@@ -1,15 +1,9 @@
-"""Matching rules. Each rule returns a list of exceptions (dicts).
-
-An exception always says WHAT is wrong, WHICH order/payment, HOW MUCH money
-is involved (in paise) and WHY we think so (evidence) - so finance can act on it.
-"""
 import pandas as pd
 from . import normalize as n
 
-AS_OF = pd.Timestamp("2026-12-09", tz=n.IST)          # last day of settlement/bank data
-MONTH_START = pd.Timestamp("2026-11-01", tz=n.IST)
-MONTH_END = pd.Timestamp("2026-12-01", tz=n.IST)
-RZ_EXPORT_START = pd.Timestamp("2026-11-01 05:30", tz=n.IST)   # Razorpay export = November in UTC
+# These four are NOT hard-coded: run_all() works them out from the files it is given,
+# so a different month's data (as in the interview) is handled without code changes.
+AS_OF = MONTH_START = MONTH_END = RZ_EXPORT_START = None
 COD_DEADLINE_DAYS = 10
 
 
@@ -160,8 +154,20 @@ def chargeback_rules(cb, st):
     return out
 
 
+def set_period(t):
+    """AS_OF = last date seen in settlements/bank. Month = the month most orders were created in.
+    Razorpay's export is cut at UTC month boundaries, i.e. 5h30m after midnight IST."""
+    global AS_OF, MONTH_START, MONTH_END, RZ_EXPORT_START
+    AS_OF = max(t["st"].settled_on.max(), t["bank"].date.max()).normalize()
+    mid = t["orders"].created_at.median()
+    MONTH_START = pd.Timestamp(year=mid.year, month=mid.month, day=1, tz=n.IST)
+    MONTH_END = MONTH_START + pd.offsets.MonthBegin(1)
+    RZ_EXPORT_START = MONTH_START + pd.Timedelta(hours=5, minutes=30)
+
+
 def run_all(d):
     t = load_all(d)
+    set_period(t)
     out = (payment_rules(t["orders"], t["pay"]) + settlement_rules(t["pay"], t["st"]) + bank_rules(t["st"], t["bank"])
            + cod_rules(t["orders"], t["cod"], t["bank"]) + refund_rules(t["orders"], t["refunds"], t["st"]) + chargeback_rules(t["cb"], t["st"]))
     return pd.DataFrame(out)
