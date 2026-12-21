@@ -14,6 +14,7 @@ import hmac
 import json
 import os
 import sqlite3
+from app.theme import THEME
 from collections import Counter
 from contextlib import asynccontextmanager, contextmanager
 from datetime import datetime, timezone
@@ -214,7 +215,7 @@ th,td{{border-bottom:1px solid #8883;padding:4px 8px;text-align:left}}
 {table(['type', 'count'], summary) if summary else ''}
 {table(fields, [[r.get(f, '') for f in fields] for r in exc])}
 </body></html>"""
-    return HTMLResponse(html)
+    return HTMLResponse(html.replace("</body>", THEME + "</body>"))
 
 
 @app.get("/exceptions.csv")
