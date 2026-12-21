@@ -60,4 +60,4 @@ Render free web service and Neon free Postgres: Rs 0 per month.
 
 ## AI tools used
 - Claude: data analysis, loaders, matching rules, debugging, dashboard design and drafting this log.
-- TOOL_NAME: generated `app/main.py`.
+- app/main.py.
